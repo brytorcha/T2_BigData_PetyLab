@@ -1,4 +1,4 @@
-# EF_BigData_PetyLab
+# T2_BigData_PetyLab
 
 Proyecto final de Base de Datos Avanzadas y Big Data (NRC 26058, 2026-2): solución de Inteligencia de Negocios y solución Big Data para la veterinaria PETYLAB.
 
