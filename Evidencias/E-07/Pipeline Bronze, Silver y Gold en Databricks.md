@@ -1,7 +1,5 @@
 # Figuras E-07a. Conteo de Bronze por tipo_registro con 550 y con 1,000 clientes.
 
-Figura E-07a. Conteo de Bronze por tipo_registro con 550 y con 1,000 clientes.
-
 1.-Código de configuración y ejecución del pipeline Bronze:
 <img width="886" height="244" alt="image" src="https://github.com/user-attachments/assets/03954140-15a9-4567-b60e-f7601127b97c" />
 <img width="886" height="301" alt="image" src="https://github.com/user-attachments/assets/8e8f8363-916d-4398-aad1-08267de0e41f" />
